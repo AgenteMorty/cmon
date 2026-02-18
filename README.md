@@ -62,8 +62,8 @@ Open it in a corner terminal, keep it running, and you'll always know when it's 
 ## Install
 
 ```bash
-git clone https://github.com/mortymort/claude-monitor.git
-cd claude-monitor
+git clone https://github.com/AgenteMorty/cmon.git
+cd cmon
 ./install.sh
 ```
 
