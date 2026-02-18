@@ -1,0 +1,19 @@
+[package]
+name = "claude-monitor"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "cmon"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.30"
+crossterm = "0.29"
+sysinfo = "0.37"
+anyhow = "1"
+chrono = "0.4"
+
+[profile.release]
+strip = true
+lto = true
